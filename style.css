@@ -6,3 +6,9 @@ body {
   padding: 0 16px;                /* spazio ai lati, utile sul telefono */
   line-height: 1.5;               /* spazio tra le righe */
 }
+
+/* Stile semplice del pulsante */
+#pulsante-ciao {
+  padding: 8px 16px;
+  cursor: pointer;
+}
